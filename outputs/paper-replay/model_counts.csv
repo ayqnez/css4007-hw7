@@ -1,0 +1,7 @@
+state,action,n_sa,next_state,n_sas,T_hat,R_hat
+A,hit,3,B,2,0.6666666666666666,0.0
+A,hit,3,END,1,0.3333333333333333,-1.0
+B,stick,2,END,2,1.0,0.0
+C,hit,1,D,1,1.0,0.0
+D,hit,1,E,1,1.0,0.0
+E,stick,1,END,1,1.0,0.0

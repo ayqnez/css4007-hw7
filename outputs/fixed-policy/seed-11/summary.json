@@ -1,0 +1,33 @@
+{
+  "100": {
+    "model_sweeps": 6,
+    "model_converged": true,
+    "states_visited": 96,
+    "states_missing": 184,
+    "missing_policy_action": [],
+    "affected_by_missing_successor": []
+  },
+  "1000": {
+    "model_sweeps": 12,
+    "model_converged": true,
+    "states_visited": 243,
+    "states_missing": 37,
+    "missing_policy_action": [],
+    "affected_by_missing_successor": []
+  },
+  "10000": {
+    "model_sweeps": 11,
+    "model_converged": true,
+    "states_visited": 280,
+    "states_missing": 0,
+    "missing_policy_action": [],
+    "affected_by_missing_successor": []
+  },
+  "games_used": 10000,
+  "cut_offs": [],
+  "outcomes": {
+    "wins": 2991,
+    "losses": 6415,
+    "draws": 594
+  }
+}

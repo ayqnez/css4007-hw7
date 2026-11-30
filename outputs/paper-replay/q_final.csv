@@ -1,0 +1,6 @@
+state,Q_hit,Q_stick,visits_hit,visits_stick,greedy
+A,-0.13922,0.0,6,0,stick
+B,0.0,-0.018100000000000005,0,4,hit
+C,0.0,0.0,2,0,tie
+D,0.0,0.0,2,0,tie
+E,0.0,0.0,0,2,tie
